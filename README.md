@@ -12,7 +12,7 @@
   <a href="https://github.com/VedaShivayogi/Healthcare-Face-Recognition-Login-System">
     💻 GitHub Repository
   </a>
-</p
+</p>
 
 
 
